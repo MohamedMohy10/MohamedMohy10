@@ -1,6 +1,6 @@
 <!-- Title & Intro -->
 <h1 align="center">Hi 👋, I'm Mohamed Mohy</h1>
-<h3 align="center"> AI & Machine learning Engineer | LLMs & RAG Systems | AI Agents | Sotware Engineer </h3>
+<h3 align="center"> AI & Machine learning Engineer | LLMs & RAG Systems | AI Agents | Software Engineer </h3>
 
 
 <!-- Views -->
