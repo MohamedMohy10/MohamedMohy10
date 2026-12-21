@@ -1,6 +1,6 @@
 <!-- Title & Intro -->
 <h1 align="center">Hi 👋, I'm Mohamed Mohy</h1>
-<h3 align="center"> AI & Machine learning Engineer | LLMs & RAG Systems | AI Agents | Software Engineer </h3>
+<h3 align="center"> AI & Machine learning Engineer | Software Engineer | LLMs & RAG Systems | AI Agents  </h3>
 
 
 <!-- Views -->
@@ -13,9 +13,7 @@
 ## 🚀 About Me
 
 AI & Machine Learning Engineer with focus on building end-to-end practical AI applications including LLM-based 
-systems, RAG pipelines, autonomous agents, and data-driven backend architectures. Strong background in Python 
-backend development and production software systems, with additional experience in computer vision and industrial 
-automation environments. 
+systems, RAG pipelines, autonomous agents, and data-driven backend architectures. background in backend development and production software systems, with additional experience in computer vision and industrial automation environments. 
 
 ---
 
